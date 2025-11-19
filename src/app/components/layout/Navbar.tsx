@@ -1,0 +1,25 @@
+export default function Navbar() {
+  return (
+    <nav className="bg-gradient-to-r from-blue-500 to-purple-600 px-8 py-5 sticky top-0 z-50 shadow-lg">
+      <div className="max-w-7xl mx-auto flex justify-between items-center">
+        <div className="text-white text-2xl font-bold tracking-tight">
+          GateToConnect
+        </div>
+        <div className="hidden md:flex gap-8 items-center text-white">
+          <a href="#browse" className="hover:text-blue-100 transition-colors">
+            Browse Jobs
+          </a>
+          <a href="#post" className="hover:text-blue-100 transition-colors">
+            Post a Job
+          </a>
+          <a href="#login" className="hover:text-blue-100 transition-colors">
+            Login
+          </a>
+          <button className="bg-white text-blue-600 px-6 py-2.5 rounded-full font-semibold hover:bg-blue-50 transition-all shadow-md">
+            Sign Up
+          </button>
+        </div>
+      </div>
+    </nav>
+  );
+}
